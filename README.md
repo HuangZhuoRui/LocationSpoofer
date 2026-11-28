@@ -10,14 +10,14 @@
 
 | 版本 | 架构 | 安装包 |
 | --- | --- | --- |
-| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.7/LocationSpoofer-v3.1.7-global-32bit-armeabi-v7a.apk) |
-| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.7/LocationSpoofer-v3.1.7-global-64bit-arm64-v8a.apk) |
+| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-32bit-armeabi-v7a.apk) |
+| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-64bit-arm64-v8a.apk) |
 
 ### 模拟器 · AwesomeDroid
 
 | 平台 | 架构 | 安装包 |
 | --- | --- | --- |
-| Windows | x64（x86_64） | [下载 AwesomeDroid 0.2.28](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.7/AwesomeDroid-0.2.28-Windows-x64-Setup.exe) |
+| Windows | x64（x86_64） | [下载 AwesomeDroid 0.2.28](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/AwesomeDroid-0.2.28-Windows-x64-Setup.exe) |
 | macOS | ARM64 | 开发中 |
 
 ## 手机端：LocationSpoofer
@@ -33,7 +33,7 @@ LocationSpoofer 在用户授权的 Android 设备上提供位置、路线及设�
 
 ### 功能与权限
 
-- **地图与搜索**：符合手机免费使用条件、已通过审核的账号可使用 OSM 地图与地点搜索；高德普通地图、卫星图和地点搜索需有效会员。首次使用前会展示高德服务隐私说明并征求同意。
+- **地图与搜索**：符合手机免费使用条件、已通过审核的账号可使用 OSM 地图与地点搜索；高德普通地图、卫星图和地点搜索需有效会员。支持 ARM 转译的模拟器（如 MuMu）安装 ARM64 安装包并持有效会员时也可使用高德地图与搜索。首次使用前会展示高德服务隐私说明并征求同意。
 - **位置与路线**：支持地图选点、收藏、定点模拟、路线模拟、路线录制、手绘路线和路线导入。循环路线从终点接回起点后继续，转弯采用平滑衔接。
 - **环境数据**：自己采集的 WiFi、基站数据可用于本地模拟；云端 WiFi、基站数据需有效会员。
 - **申请与会员**：已批准包名不因会员到期而失效。到期后仍可登录、检查更新及续费；符合条件的手机账号继续使用免费功能。
@@ -45,7 +45,7 @@ LocationSpoofer 在用户授权的 Android 设备上提供位置、路线及设�
 
 64 位 Android 设备优先选择 ARM64，支持的 32 位设备选择 ARM32。使用全局方案需要相应的 Root 和框架支持，请按客户端提示配置推荐作用域。
 
-更新时保留数据覆盖安装，并重启设备加载模块。旧非全局版本保留兼容更新入口，更新后的实现统一为全局方案。客户端更新页面显示最新版更新日志；有新版时提供下载，已是最新版时可继续检查更新。
+更新时保留数据覆盖安装，并重启设备加载模块。旧非全局版本保留兼容更新入口，更新后的实现统一为全局方案。自 **3.1.8** 起，客户端内置应用内差分更新能力，后续新版本之间升级时优先下载更小的增量补丁并在本地校验合成；老版本升级或补丁不可用时自动回退完整安装包下载。客户端更新页面显示最新版更新日志；有新版时提供下载，已是最新版时可继续检查更新。
 
 ## Windows 模拟器：AwesomeDroid
 

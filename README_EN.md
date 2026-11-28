@@ -10,14 +10,14 @@ Two products for Android development and testing: the **LocationSpoofer** Androi
 
 | Edition | Architecture | Installer |
 | --- | --- | --- |
-| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.7/LocationSpoofer-v3.1.7-global-32bit-armeabi-v7a.apk) |
-| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.7/LocationSpoofer-v3.1.7-global-64bit-arm64-v8a.apk) |
+| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-32bit-armeabi-v7a.apk) |
+| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-64bit-arm64-v8a.apk) |
 
 ### Desktop emulator · AwesomeDroid
 
 | Platform | Architecture | Installer |
 | --- | --- | --- |
-| Windows | x64 (x86_64) | [Download AwesomeDroid 0.2.28](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.7/AwesomeDroid-0.2.28-Windows-x64-Setup.exe) |
+| Windows | x64 (x86_64) | [Download AwesomeDroid 0.2.28](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/AwesomeDroid-0.2.28-Windows-x64-Setup.exe) |
 | macOS | ARM64 | In development |
 
 ## Android client: LocationSpoofer
@@ -33,7 +33,7 @@ LocationSpoofer provides location, route, and device-environment testing on Andr
 
 ### Features and access
 
-- **Maps and search:** approved accounts on eligible phones can use OSM maps and place search for free. AMap roadmap, satellite imagery, and place search require an active membership. A privacy notice and consent prompt are shown before first use.
+- **Maps and search:** approved accounts on eligible phones can use OSM maps and place search for free. AMap roadmap, satellite imagery, and place search require an active membership. ARM-translating emulators (such as MuMu) with the ARM64 APK and an active membership can also use AMap maps and search. A privacy notice and consent prompt are shown before first use.
 - **Location and routes:** map selection, favorites, fixed-location simulation, route simulation, physical route recording, freehand drawing, and route import. Looping routes connect the end back to the start and repeat in the original direction, with smooth turns.
 - **Environment data:** locally collected WiFi and cell data can be used for local simulation. Cloud WiFi and cell datasets require an active membership.
 - **Applications and membership:** approved packages remain approved after membership expires. Users can still sign in, check for updates, and renew; eligible phone accounts retain access to free features.
@@ -45,7 +45,7 @@ Map, sensor, and other system capabilities depend on the actual device environme
 
 Choose ARM64 for 64-bit Android devices, or ARM32 for supported 32-bit devices. The global scheme requires compatible Root and framework support; follow the client's recommended scope settings.
 
-Install updates over the existing application without clearing data, then restart the device to load the module. Older non-global clients retain a compatible update path and migrate to the global implementation. The update page displays the latest release notes and offers downloads when a newer version is available. Users already on the latest version can continue checking for updates.
+Install updates over the existing application without clearing data, then restart the device to load the module. Older non-global clients retain a compatible update path and migrate to the global implementation. Starting from **3.1.8**, the Android client includes built-in in-app differential updates so future upgrades prefer smaller delta patches verified and reconstructed locally, falling back to full APK downloads when upgrading from older releases or when no patch is available. The update page displays the latest release notes and offers downloads when a newer version is available. Users already on the latest version can continue checking for updates.
 
 ## Windows emulator: AwesomeDroid
 
