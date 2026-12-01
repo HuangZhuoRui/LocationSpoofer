@@ -10,8 +10,8 @@ Two products for Android development and testing: the **LocationSpoofer** Androi
 
 | Edition | Architecture | Installer |
 | --- | --- | --- |
-| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-32bit-armeabi-v7a.apk) |
-| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-64bit-arm64-v8a.apk) |
+| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.9/LocationSpoofer-v3.1.9-global-32bit-armeabi-v7a.apk) |
+| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.9/LocationSpoofer-v3.1.9-global-64bit-arm64-v8a.apk) |
 
 ### Desktop emulator · AwesomeDroid
 
@@ -26,7 +26,7 @@ LocationSpoofer provides location, route, and device-environment testing on Andr
 
 ### Getting started
 
-1. Register and sign in through the client. Email is optional during registration.
+1. Complete the startup Root, module, and runtime permission checks and language setup, then register or sign in through the client (email is optional during registration).
 2. Open the test-package application page, select the applications to test, and describe your purpose. Multiple applications can share one purpose statement. The [application website](https://apply.awesomeedition.com/) is also available.
 3. Each account can have at most **10 approved or pending package names**. Applications will be reviewed as soon as possible; status and review results are available in the client.
 4. After approval, select which approved applications should receive simulated data. Registered package names can be removed to free up slots.
@@ -37,7 +37,7 @@ LocationSpoofer provides location, route, and device-environment testing on Andr
 - **Location and routes:** map selection, favorites, fixed-location simulation, route simulation, physical route recording, freehand drawing, and route import. Looping routes connect the end back to the start and repeat in the original direction, with smooth turns.
 - **Environment data:** locally collected WiFi and cell data can be used for local simulation. Cloud WiFi and cell datasets require an active membership.
 - **Applications and membership:** approved packages remain approved after membership expires. Users can still sign in, check for updates, and renew; eligible phone accounts retain access to free features.
-- **Device restrictions:** emulators and devices using the no-TEE/direct-login mode still require an active membership for maps, simulation, and related features. Check the client for the device's current status.
+- **Device restrictions:** emulators and devices using unverified direct login still require an active membership for maps, simulation, and related features; rooted ARM physical phones with unavailable TEE can still verify via physical bus checks. Check the client for the device's current status.
 
 Map, sensor, and other system capabilities depend on the actual device environment. Online maps and search require a network connection.
 

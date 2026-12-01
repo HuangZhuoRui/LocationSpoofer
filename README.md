@@ -10,8 +10,8 @@
 
 | 版本 | 架构 | 安装包 |
 | --- | --- | --- |
-| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-32bit-armeabi-v7a.apk) |
-| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/LocationSpoofer-v3.1.8-global-64bit-arm64-v8a.apk) |
+| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.9/LocationSpoofer-v3.1.9-global-32bit-armeabi-v7a.apk) |
+| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.9/LocationSpoofer-v3.1.9-global-64bit-arm64-v8a.apk) |
 
 ### 模拟器 · AwesomeDroid
 
@@ -26,7 +26,7 @@ LocationSpoofer 在用户授权的 Android 设备上提供位置、路线及设�
 
 ### 开始使用
 
-1. 在客户端注册并登录账号，注册邮箱为选填。
+1. 先在引导中完成 Root、模块及运行权限检查并选择语言，随后在客户端注册或登录账号，注册邮箱为选填。
 2. 打开“申请测试包名”，从应用列表选择需要测试的应用，填写测试用途。支持多选应用，共用一份用途说明；也可以使用 [申请网站](https://apply.awesomeedition.com/)。
 3. 每个账号最多保留 **10 个已批准或待审核的包名**，提交后会尽快审核；客户端可查看申请状态与审核结果。
 4. 申请通过后，在生效应用列表中选择需要模拟的应用。已申请的包名支持删除，以释放名额。
@@ -37,7 +37,7 @@ LocationSpoofer 在用户授权的 Android 设备上提供位置、路线及设�
 - **位置与路线**：支持地图选点、收藏、定点模拟、路线模拟、路线录制、手绘路线和路线导入。循环路线从终点接回起点后继续，转弯采用平滑衔接。
 - **环境数据**：自己采集的 WiFi、基站数据可用于本地模拟；云端 WiFi、基站数据需有效会员。
 - **申请与会员**：已批准包名不因会员到期而失效。到期后仍可登录、检查更新及续费；符合条件的手机账号继续使用免费功能。
-- **设备限制**：模拟器及无 TEE／直接登录模式仍需有效会员才能使用地图、模拟等功能。具体状态以客户端显示为准。
+- **设备限制**：模拟器及未完成真机认证的直接登录模式仍需有效会员才能使用地图、模拟等功能；已授 Root 的原生 ARM 手机在 TEE 异常时可通过底层物理硬件校验认证。具体状态以客户端显示为准。
 
 地图、传感器及其他系统能力的可用范围以设备实际运行情况为准。在线地图和搜索需要网络连接。
 
