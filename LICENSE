@@ -1,33 +1,74 @@
-GPL-3.0 License
+Proprietary Software License — All Rights Reserved
 
-Copyright (C) 2026 SuseOAA
+Copyright (c) 2026 AwesomeEdition.com (HuangZhuoRui)
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
+1. Scope
+This repository serves as the official distribution, documentation, and issue
+tracking portal for LocationSpoofer and AwesomeDroid ("the Software").
+All current releases of the Software, including prebuilt binaries, installers,
+updates, and accompanying assets published in this repository, are proprietary
+and closed-source software. All rights not expressly granted are reserved.
 
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
+2. Permitted Use
+Subject to applicable laws and the usage rules described in the documentation,
+you are granted a limited, non-exclusive, non-transferable, revocable license
+to download, install, and use the unmodified official releases of the Software
+solely for lawful development, debugging, and authorized testing.
 
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <https://www.gnu.org/licenses/>.
+3. Restrictions
+Without prior written permission from the copyright holder, you may not:
+- redistribute, mirror, sell, rent, sublicense, or commercially exploit the
+  Software or its installers;
+- reverse engineer, decompile, disassemble, tamper with, or bypass licensing,
+  authentication, or access-control mechanisms of the Software;
+- remove or alter any copyright, trademark, or proprietary notices.
+
+4. Historical Open-Source Releases
+Earlier versions of LocationSpoofer that were publicly released as source code
+under GNU GPL v3.0 remain subject to the license terms originally accompanying
+those historical releases. Current closed-source releases are distributed solely
+under this Proprietary Software License and are not licensed under the GPL.
+
+5. Third-Party Components
+The Software may include or interact with third-party open-source libraries,
+SDKs, or services. Such third-party components remain subject to their
+respective copyrights and license terms.
+
+6. Disclaimer of Warranty and Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
 
 ---
 
-                    GNU GENERAL PUBLIC LICENSE
-                       Version 3, 29 June 2007
+专有软件许可声明（保留所有权利）
 
- Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
- Everyone is permitted to copy and distribute verbatim copies
- of this license document, but changing it is not allowed.
+版权所有 © 2026 AwesomeEdition.com (HuangZhuoRui)
 
-                            Preamble
+1. 适用范围
+本仓库仅作为 LocationSpoofer 与 AwesomeDroid（下称“本软件”）的官方发布页、
+文档与问题反馈入口。本仓库当前发布的全部安装包、更新包及随附资源均为闭源专有
+软件，不开放对应源代码，未明确授予的一切权利均予保留。
 
-  The GNU General Public License is a free, copyleft license for
-software and other kinds of works.
+2. 许可使用
+在遵守适用法律法规及项目文档使用规则的前提下，版权方授予您有限的、非独占的、
+不可转让且可撤销的许可，仅允许您下载、安装和使用官方未修改版本，用于合法的
+应用开发、调试及已获授权的测试用途。
 
-  For the precise terms and conditions for copying, distribution and
-modification, see https://www.gnu.org/licenses/gpl-3.0.txt
+3. 使用限制
+未经版权方事先书面许可，您不得：
+- 二次分发、镜像搬运、出售、出租、转授权或以其他商业方式利用本软件及其安装包；
+- 对本软件进行逆向工程、反编译、反汇编、篡改，或绕过其授权、认证与访问控制机制；
+- 移除或修改本软件及文档中的任何版权、商标或所有权声明。
+
+4. 历史开源版本说明
+早期曾以 GNU GPL v3.0 公开发布源码的历史版本，仍按其各自原附带的许可条款执行。
+当前及后续闭源发行版本不再适用 GPL 协议，仅适用本专有软件许可声明。
+
+5. 第三方组件
+本软件可能包含或调用第三方开源库、SDK 或在线服务，相关组件均受其各自版权及
+许可协议约束。
+
+6. 免责声明
+本软件按“现状”提供，不附带任何明示或暗示的担保。因使用或无法使用本软件所产生
+的任何直接或间接损失及法律责任，版权方概不承担。

@@ -10,8 +10,8 @@ Two products for Android development and testing: the **LocationSpoofer** Androi
 
 | Edition | Architecture | Installer |
 | --- | --- | --- |
-| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.0/LocationSpoofer-v3.2.0-global-32bit-armeabi-v7a.apk) |
-| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.0/LocationSpoofer-v3.2.0-global-64bit-arm64-v8a.apk) |
+| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.1/LocationSpoofer-v3.2.1-global-32bit-armeabi-v7a.apk) |
+| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.1/LocationSpoofer-v3.2.1-global-64bit-arm64-v8a.apk) |
 
 ### Desktop emulator · AwesomeDroid
 
@@ -73,6 +73,6 @@ Relevant features may process account information, device identifiers, and test 
 
 ## License and third-party components
 
-LocationSpoofer code in this repository is provided under GNU GPL v3.0 or later as declared in [LICENSE](LICENSE). AwesomeDroid and its bundled components are subject to their respective license notices. Third-party components retain their own copyrights and license terms.
+This repository serves as the official release, documentation, and issue-tracking portal for **LocationSpoofer** and **AwesomeDroid**. Current releases of both LocationSpoofer and AwesomeDroid are proprietary, closed-source software governed by the terms in [LICENSE](LICENSE) and are no longer licensed under GNU GPL (earlier open-source releases remain subject to the license terms originally accompanying them). Third-party components and services retain their own copyrights and license terms.
 
 Copyright © 2026 AwesomeEdition.com

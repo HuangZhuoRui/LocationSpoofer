@@ -10,8 +10,8 @@
 
 | 版本 | 架构 | 安装包 |
 | --- | --- | --- |
-| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.0/LocationSpoofer-v3.2.0-global-32bit-armeabi-v7a.apk) |
-| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.0/LocationSpoofer-v3.2.0-global-64bit-arm64-v8a.apk) |
+| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.1/LocationSpoofer-v3.2.1-global-32bit-armeabi-v7a.apk) |
+| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.1/LocationSpoofer-v3.2.1-global-64bit-arm64-v8a.apk) |
 
 ### 模拟器 · AwesomeDroid
 
@@ -73,6 +73,6 @@ Root 和系统级接口可能影响设备稳定性与数据安全，请使用有
 
 ## 许可与第三方组件
 
-本仓库 LocationSpoofer 代码按 [LICENSE](LICENSE) 中声明的 GNU GPL v3.0 或更新版本提供。AwesomeDroid 及其随附组件以各自的许可声明为准；第三方组件的版权和许可按各自声明执行。
+本仓库现作为 **LocationSpoofer** 与 **AwesomeDroid** 的官方发布、使用说明及问题反馈入口。当前发布的 LocationSpoofer 与 AwesomeDroid 安装包均为闭源专有软件，适用 [LICENSE](LICENSE) 中的专有许可声明，不再适用 GNU GPL 协议（早期曾公开发布源码的历史版本仍按其原附带许可条款执行）。第三方组件与服务的版权和许可按其各自声明执行。
 
 Copyright © 2026 AwesomeEdition.com
