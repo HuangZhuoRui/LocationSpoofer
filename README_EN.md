@@ -10,15 +10,15 @@ Two products for Android development and testing: the **LocationSpoofer** Androi
 
 | Edition | Architecture | Installer |
 | --- | --- | --- |
-| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.1/LocationSpoofer-v3.2.1-global-32bit-armeabi-v7a.apk) |
-| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.1/LocationSpoofer-v3.2.1-global-64bit-arm64-v8a.apk) |
+| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/LocationSpoofer-v3.2.2-global-32bit-armeabi-v7a.apk) |
+| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/LocationSpoofer-v3.2.2-global-64bit-arm64-v8a.apk) |
 
 ### Desktop emulator · AwesomeDroid
 
 | Platform | Architecture | Installer |
 | --- | --- | --- |
-| Windows | x64 (x86_64) | [Download AwesomeDroid 0.2.28](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.1.8/AwesomeDroid-0.2.28-Windows-x64-Setup.exe) |
-| macOS | ARM64 | In development |
+| Windows | x64 (x86_64) | [Download AwesomeDroid 1.0.0](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/AwesomeDroid-1.0.0-Windows-x64-Setup.exe) |
+| macOS | ARM64 (Apple Silicon) | [Download AwesomeDroid 1.0.0](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/AwesomeDroid-1.0.0-macOS-arm64.dmg) |
 
 ## Android client: LocationSpoofer
 
@@ -47,19 +47,17 @@ Choose ARM64 for 64-bit Android devices, or ARM32 for supported 32-bit devices. 
 
 Install updates over the existing application without clearing data, then restart the device to load the module. Older non-global clients retain a compatible update path and migrate to the global implementation. Starting from **3.1.8**, the Android client includes built-in in-app differential updates so future upgrades prefer smaller delta patches verified and reconstructed locally, falling back to full APK downloads when upgrading from older releases or when no patch is available. The update page displays the latest release notes and offers downloads when a newer version is available. Users already on the latest version can continue checking for updates.
 
-## Windows emulator: AwesomeDroid
+## Desktop emulator: AwesomeDroid
 
-AwesomeDroid is a separate Android development and testing emulator with an accompanying Android 17 system and tools for application installation, debugging, location, and route testing.
+AwesomeDroid is a separate Android development and testing emulator with an accompanying Android 17 system and tools for application installation, debugging, on-demand Root toggle, system-level network capture, full hardware simulation, and location/environment testing.
 
-Windows **0.2.28** is available as a complete x64 installer containing the client, Emulator, ADB, runtime dependencies, and system image. No separate image download is required.
+**1.0.0** is now available as complete installers for both **Windows x64** and **macOS ARM64 (Apple Silicon)**, bundling the client, Emulator, ADB, and full Android 17 system image with no separate image download required.
 
-1. Download and run the Windows installer, then follow its instructions.
-2. If WebView2 is missing, the installer downloads and installs it.
+1. **Windows:** download and run `AwesomeDroid-1.0.0-Windows-x64-Setup.exe`, then follow the prompts. Missing WebView2 or VC++ runtimes are installed automatically.
+2. **macOS:** download and open `AwesomeDroid-1.0.0-macOS-arm64.dmg`, then drag `AwesomeDroid.app` into `Applications`.
 3. Launch the client and follow the sign-in or registration prompts. Feature access follows the account's entitlements.
 
 Device and application data are stored separately; installation and updates do not intentionally clear that directory. Once signed in and ready, the client checks for updates automatically. New-version prompts show the version and release notes; downloads and installation require confirmation.
-
-The **macOS ARM64** version remains in development. Public download availability will be announced in this repository and on Telegram. No macOS installer is included in this release.
 
 ## Safety, permitted use, and disclaimer
 
