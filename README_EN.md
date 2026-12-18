@@ -10,8 +10,8 @@ Two products for Android development and testing: the **LocationSpoofer** Androi
 
 | Edition | Architecture | Installer |
 | --- | --- | --- |
-| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/LocationSpoofer-v3.2.2-global-32bit-armeabi-v7a.apk) |
-| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/LocationSpoofer-v3.2.2-global-64bit-arm64-v8a.apk) |
+| Global | 32-bit ARM | [Download ARM32 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/LocationSpoofer-v3.3.0-global-32bit-armeabi-v7a.apk) |
+| Global | 64-bit ARM | [Download ARM64 APK](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/LocationSpoofer-v3.3.0-global-64bit-arm64-v8a.apk) |
 
 ### Desktop emulator · AwesomeDroid
 

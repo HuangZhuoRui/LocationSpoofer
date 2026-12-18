@@ -10,8 +10,8 @@
 
 | 版本 | 架构 | 安装包 |
 | --- | --- | --- |
-| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/LocationSpoofer-v3.2.2-global-32bit-armeabi-v7a.apk) |
-| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/LocationSpoofer-v3.2.2-global-64bit-arm64-v8a.apk) |
+| 全局 | 32 位 ARM | [下载 ARM32 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/LocationSpoofer-v3.3.0-global-32bit-armeabi-v7a.apk) |
+| 全局 | 64 位 ARM | [下载 ARM64 安装包](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/LocationSpoofer-v3.3.0-global-64bit-arm64-v8a.apk) |
 
 ### 模拟器 · AwesomeDroid
 
