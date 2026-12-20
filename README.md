@@ -17,8 +17,8 @@
 
 | 平台 | 架构 | 安装包 |
 | --- | --- | --- |
-| Windows | x64（x86_64） | [下载 AwesomeDroid 1.0.0](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/AwesomeDroid-1.0.0-Windows-x64-Setup.exe) |
-| macOS | ARM64（Apple Silicon） | [下载 AwesomeDroid 1.0.0](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/AwesomeDroid-1.0.0-macOS-arm64.dmg) |
+| Windows | x64（x86_64） | [下载 AwesomeDroid 1.0.1](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/AwesomeDroid-1.0.1-Windows-x64-Setup.exe) |
+| macOS | ARM64（Apple Silicon） | [下载 AwesomeDroid 1.0.1](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/AwesomeDroid-1.0.1-macOS-arm64.dmg) |
 
 ## 手机端：LocationSpoofer
 
@@ -51,10 +51,10 @@ LocationSpoofer 在用户授权的 Android 设备上提供位置、路线及设�
 
 AwesomeDroid 是独立的 Android 开发与测试模拟器，提供配套 Android 17 系统，支持应用安装与调试、按需开关 Root、系统级网络抓包、完整硬件仿真以及位置与综合环境测试能力。
 
-**1.0.0** 现已同时提供 **Windows x64** 与 **macOS ARM64（Apple Silicon）** 完整安装包，均内置客户端、Emulator、ADB 及完整 Android 17 系统镜像，无需另行下载镜像。
+**1.0.1** 现已同时提供 **Windows x64** 与 **macOS ARM64（Apple Silicon）** 完整安装包，均内置客户端、Emulator、ADB 及完整 Android 17 系统镜像，无需另行下载镜像。
 
-1. **Windows**：下载并双击 `AwesomeDroid-1.0.0-Windows-x64-Setup.exe`，按提示完成安装；缺少 WebView2 或 VC++ 运行库时，安装器会自动补装。
-2. **macOS**：下载并打开 `AwesomeDroid-1.0.0-macOS-arm64.dmg`，将 `AwesomeDroid.app` 拖入“应用程序”文件夹即可使用。
+1. **Windows**：下载并双击 `AwesomeDroid-1.0.1-Windows-x64-Setup.exe`，按提示完成安装；缺少 WebView2 或 VC++ 运行库时，安装器会自动补装。
+2. **macOS**：下载并打开 `AwesomeDroid-1.0.1-macOS-arm64.dmg`，将 `AwesomeDroid.app` 拖入“应用程序”文件夹即可使用。
 3. 启动后按客户端提示登录或注册，按账号权益使用对应功能。
 
 设备和应用数据保存在独立目录中，覆盖安装和更新不会主动清空该目录。登录就绪后自动检查更新，发现新版会显示版本号和更新日志；下载与安装需用户确认。
