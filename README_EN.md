@@ -17,8 +17,8 @@ Two products for Android development and testing: the **LocationSpoofer** Androi
 
 | Platform | Architecture | Installer |
 | --- | --- | --- |
-| Windows | x64 (x86_64) | [Download AwesomeDroid 1.0.0](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/AwesomeDroid-1.0.0-Windows-x64-Setup.exe) |
-| macOS | ARM64 (Apple Silicon) | [Download AwesomeDroid 1.0.0](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.2.2/AwesomeDroid-1.0.0-macOS-arm64.dmg) |
+| Windows | x64 (x86_64) | [Download AwesomeDroid 1.0.1](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/AwesomeDroid-1.0.1-Windows-x64-Setup.exe) |
+| macOS | ARM64 (Apple Silicon) | [Download AwesomeDroid 1.0.1](https://github.com/HuangZhuoRui/LocationSpoofer/releases/download/v3.3.0/AwesomeDroid-1.0.1-macOS-arm64.dmg) |
 
 ## Android client: LocationSpoofer
 
@@ -51,10 +51,10 @@ Install updates over the existing application without clearing data, then restar
 
 AwesomeDroid is a separate Android development and testing emulator with an accompanying Android 17 system and tools for application installation, debugging, on-demand Root toggle, system-level network capture, full hardware simulation, and location/environment testing.
 
-**1.0.0** is now available as complete installers for both **Windows x64** and **macOS ARM64 (Apple Silicon)**, bundling the client, Emulator, ADB, and full Android 17 system image with no separate image download required.
+**1.0.1** is now available as complete installers for both **Windows x64** and **macOS ARM64 (Apple Silicon)**, bundling the client, Emulator, ADB, and full Android 17 system image with no separate image download required.
 
-1. **Windows:** download and run `AwesomeDroid-1.0.0-Windows-x64-Setup.exe`, then follow the prompts. Missing WebView2 or VC++ runtimes are installed automatically.
-2. **macOS:** download and open `AwesomeDroid-1.0.0-macOS-arm64.dmg`, then drag `AwesomeDroid.app` into `Applications`.
+1. **Windows:** download and run `AwesomeDroid-1.0.1-Windows-x64-Setup.exe`, then follow the prompts. Missing WebView2 or VC++ runtimes are installed automatically.
+2. **macOS:** download and open `AwesomeDroid-1.0.1-macOS-arm64.dmg`, then drag `AwesomeDroid.app` into `Applications`.
 3. Launch the client and follow the sign-in or registration prompts. Feature access follows the account's entitlements.
 
 Device and application data are stored separately; installation and updates do not intentionally clear that directory. Once signed in and ready, the client checks for updates automatically. New-version prompts show the version and release notes; downloads and installation require confirmation.
